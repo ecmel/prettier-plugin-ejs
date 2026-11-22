@@ -67,4 +67,5 @@ Please check [Prettier Docs](https://prettier.io/docs/en/plugins.html) for other
 
 ## Note
 
-Tags which contains the greater then symbol `>` are ignored.
+EJS inside `<script>`, `<style>`, `<textarea>` and `<title>` is left untouched.
+Attributes containing EJS are printed as is.
